@@ -1,0 +1,1 @@
+import{Cn as e,Di as t,F as n,vt as r,wi as i}from"./index-DuhlJfzK.js";var a=t(i(),1);function o(t){let i=e(()=>r(t)),{isStatic:o}=a.useContext(n);if(o){let[,e]=a.useState(t);a.useEffect(()=>i.on(`change`,e),[])}return i}export{o as t};

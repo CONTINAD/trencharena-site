@@ -1,1 +1,0 @@
-import{Cn as e,F as t,_i as n,mi as r,vt as i}from"./index-3wAhOKSk.js";var a=n(r(),1);function o(n){let r=e(()=>i(n)),{isStatic:o}=a.useContext(t);if(o){let[,e]=a.useState(n);a.useEffect(()=>r.on(`change`,e),[])}return r}export{o as t};
